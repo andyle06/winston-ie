@@ -1,11 +1,58 @@
 ---
-import Welcome from '../components/Welcome.astro';
-import Layout from '../layouts/Layout.astro';
 
-// Welcome to Astro! Wondering what to do next? Check out the Astro documentation at https://docs.astro.build
-// Don't want to use any of this? Delete everything in this file, the `assets`, `components`, and `layouts` directories, and start fresh.
 ---
 
-<Layout>
-	<Welcome />
-</Layout>
+<html lang="fr">
+	<head>
+		<meta charset="utf-8" />
+		<title>winston.ie</title>
+		<style>
+			* {
+				margin: 0;
+				padding: 0;
+				box-sizing: border-box;
+			}
+
+			body {
+				font-family: "Georgia", serif;
+				background: #ffffff;
+				color: #111111;
+				display: flex;
+				flex-direction: column;
+				align-items: center;
+				justify-content: center;
+				height: 100vh;
+			}
+
+			h1 {
+				font-size: 1.2rem;
+				font-weight: normal;
+				letter-spacing: 0.05em;
+			}
+			nav {
+				margin-top: 2rem;
+				display: flex;
+				gap: 2rem;
+			}
+
+			nav a {
+				text-decoration: none;
+				color: #111111;
+				font-family: "Georgia", serif;
+				font-size: 0.85rem;
+				letter-spacing: 0.15em;
+			}
+
+			nav a:hover {
+				opacity: 0.4;
+			}
+		</style>
+	</head>
+	<body>
+		<h1>Quiet visual archive.</h1>
+		<nav>
+			<a href="/canada">CANADA</a>
+			<a href="/asia">ASIA</a>
+		</nav>
+	</body>
+</html>
